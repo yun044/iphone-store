@@ -1,10 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>$Title$</title>
+  <title>iPhone 17 Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="iphone-style.css">
 </head>
+
 <body>
-$END$
+
+<div class="top-block">
+  <img src="iphones.jpg" class="phone-img" alt="iPhone 17 Pro">
+  <h1 class="main-title">iPhone 17 Pro</h1>
+  <p class="main-sub">Будущее уже здесь. Первый смартфон с голографическим дисплеем.</p>
+  <a href="https://www.apple.com/iphone-17-pro/" target="_blank"><button class="btn-main">Купить</button></a>
+</div>
+
+
+<div class="config-block">
+  
+  <h2 class="config-title">Выберите конфигурацию</h2>
+  
+  <div class="option">
+    <h3>Цвет</h3>
+    
+    <input type="radio" name="color" id="c1" checked>
+    <label class="btn-option" for="c1">Silver</label>
+    
+    <input type="radio" name="color" id="c2">
+    <label class="btn-option" for="c2">Cosmic Orange</label>
+    
+    <input type="radio" name="color" id="c3">
+    <label class="btn-option" for="c3">Deep Blue</label>
+  </div>
+  
+  <div class="option">
+    <h3>Память</h3>
+    
+    <input type="radio" name="memory" id="m1" checked>
+    <label class="btn-option" for="m1" onclick="setPrice(1299)">256 GB</label>
+    
+    <input type="radio" name="memory" id="m2">
+    <label class="btn-option" for="m2" onclick="setPrice(1499)">512 GB</label>
+    
+    <input type="radio" name="memory" id="m3">
+    <label class="btn-option" for="m3" onclick="setPrice(1799)">1 TB</label>
+  </div>
+  
+  <p class="price" id="price">1299$</p>
+</div>
+
+
+<div class="desc-block">
+  
+  <h2 class="block-title">Описание модели</h2>
+  
+  <p class="product-desc">
+    iPhone 17 Pro — это революционный смартфон, который переопределяет понятие мобильных технологий.
+    Впервые используется голографический дисплей, создающий трёхмерные изображения без специальных очков.
+  </p>
+  
+  <p class="product-desc">
+    Камера Quantum Vision с разрешением 108 МП позволяет снимать профессиональные фотографии
+    и видео в любых условиях. Аккумулятор с технологией HyperCharge заряжается до 80% всего за 15 минут.
+  </p>
+  
+  <div class="feature-list">
+    <div class="feature">6.7″ Holographic Display</div>
+    <div class="feature">Чип A19 Bionic</div>
+    <div class="feature">108 МП камера</div>
+    <div class="feature">Титановый корпус</div>
+    <div class="feature">Быстрая зарядка</div>
+    <div class="feature">Съёмка 8K видео</div>
+  </div>
+</div>
+
+<div class="footer">
+  © 2025 Apple Iphone. Все права защищены.
+</div>
+
+<script>
+    function setPrice(val) {
+        document.getElementById("price").innerText = val + "$";
+    }
+</script>
 </body>
 </html>
